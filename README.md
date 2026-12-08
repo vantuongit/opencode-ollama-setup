@@ -1,6 +1,6 @@
 # OpenCode + Ollama setup: free local AI coding (Shipped Tonight)
 
-Companion repo for the video **OpenCode + Ollama: Free Local AI Coding**: https://youtu.be/-fUn8PChQQA (public from Dec 10, 2026, 00:00 GMT+7)
+Companion repo for the video **OpenCode + Ollama: Free Local AI Coding**: https://youtu.be/-fUn8PChQQA (public from Dec 9, 2026, 00:00 GMT+7)
 
 Recorded and tested on **2026-12-07** with OpenCode 2.4.5 and Ollama 0.40.21 on an Apple M2 Mac with 16 GB of memory (macOS). Windows lines are from the official docs, not tested here.
 
